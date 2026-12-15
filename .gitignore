@@ -1,0 +1,7 @@
+# Virtual environment (recreate with setup.ps1)
+.venv/
+
+# Saved user settings
+settings.json
+
+__pycache__/
