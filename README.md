@@ -3,6 +3,11 @@
 A small timer for rehearsing and giving talks, usable with a screen reader. It beeps on the audio
 output you choose, so the signals can go to an earphone instead of the room speakers.
 
+## Requirements
+
+Windows and Python 3 (`python` on the PATH). After cloning, run `setup.ps1` once in
+PowerShell (see Setup below).
+
 ## Start
 
 Run `timer.cmd` (no console window), or `.venv\Scripts\python.exe timer.py`.
